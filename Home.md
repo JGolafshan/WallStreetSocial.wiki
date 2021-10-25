@@ -1,4 +1,4 @@
-# Welcome to the WallStreet Social wiki!
+# WallStreet Social Documentation
 
 ### External links
 * [ML Model For Download]() - No Link Needed, Model is within github size specifications
