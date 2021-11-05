@@ -7,3 +7,6 @@
 ### For Developers
 * [Release Notes](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#release-notes)
 * [Folder Structure](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#folder-structure)
+* [Features](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#folder-structure)
+* [Function Description](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#folder-structure)
+* [Python Examples](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#folder-structure)
