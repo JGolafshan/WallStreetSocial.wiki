@@ -5,8 +5,5 @@
 * [Kaggle Project](https://www.kaggle.com/johnhutton/visualization-of-wallstreetbets-word-vectors)
 
 ### For Developers
-* [Release Notes]()
-* [Folder Structure]()
-* [Features]()
-* [Function Description]()
-* [Python Examples]()
+* [Release Notes](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#release-notes)
+* [Folder Structure](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Developers#folder-structure)
