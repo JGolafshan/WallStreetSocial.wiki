@@ -11,4 +11,4 @@
 
 ### For Maintainers
 * [Release Notes](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Maintainers#release-notes)
-* [Folder Structure](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Maintainers#release-notes)
+* [Folder Structure](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Maintainers#folder-structure)
