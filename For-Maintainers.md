@@ -1,6 +1,6 @@
 ## Release Notes
-### Release Notes
-Current version is v1.0.0-alpha
+### v1.0.0-alpha
+
 
 
 
