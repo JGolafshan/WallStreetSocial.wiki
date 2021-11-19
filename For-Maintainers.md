@@ -1,3 +1,9 @@
+## Release Notes
+### Release Notes
+Current version is v1.0.0-alpha
+
+
+
 ## Folder Structure
 ````
 ├── README.py
