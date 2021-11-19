@@ -6,7 +6,6 @@
 
 ### For Users
 * [Features](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Users#features)
-* [Function Description](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Users#function-description)
 * [Python Examples](https://github.com/JGolafshan/WallStreetSocial/wiki/For-Users#features)
 
 ### For Maintainers
